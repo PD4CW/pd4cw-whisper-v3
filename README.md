@@ -37,6 +37,12 @@ The final version of **PD4CW**'s Whisper: a pocket-sized stereo recorder for nat
 ## UltraNox — Explore the Unheard
 A 19 × 29 mm board with an Infineon MEMS microphone and an instrumentation amplifier, connected with a standard 4-pole jack cable. It amplifies at the source, so the cable length does not matter for the signal.
 
+- **Sample rate 384 kHz or 192 kHz:** the recorder's own ADC samples at 768 kS/s per channel and averages down, so the anti-alias filtering is done digitally.
+- **Bandwidth about 10 to 240 kHz:** a high-pass at 10.3 kHz keeps wind and birdsong out, and a gentle low-pass at 241 kHz (-1.4 dB at 150 kHz) keeps the band flat where bats call.
+- **Quiet and loud path:** like the audio inputs, the signal is taken twice: amplified 21× for faint calls and unamplified for loud ones close by. The firmware merges both, so nearby bats do not clip.
+- **Listens before it records:** a comparator watches the signal in low-power mode with an adaptive threshold (about 45-48 dB SPL at 45 kHz, so a common pipistrelle at roughly 15 m, calculated). Only a call starts a recording.
+- **Frugal:** about 0.77 mA while listening, and fully off outside the listening window (by default sunset to sunrise).
+
 | | |
 |---|---|
 | ![UltraNox board](docs/ultranox-board.png) | ![UltraNox case](docs/ultranox-case.png) |
