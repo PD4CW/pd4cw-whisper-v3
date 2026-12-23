@@ -1,0 +1,47 @@
+# Whisper rev3 — ultra-quiet binaural field recorder
+
+The final version of **PD4CW**'s Whisper: a pocket-sized stereo recorder for nature sound, built for audiophile quality and weeks in the field. With the UltraNox add-on it also listens for bats in the ultrasonic range.
+
+![Whisper rev3 with two 18650 cells](docs/case-battery.png)
+
+## What it does
+- **Binaural stereo:** two electret capsules, one per ear, on a single 3.5 mm stereo jack. Made for the PUI AOM-5024 and Primo EM272.
+- **Extremely low noise:** discrete preamp with a matched SSM2212 transistor pair, about **-130 dBu EIN** (A-weighted, 150 Ω).
+- **32-bit float without clipping:** every channel runs through a quiet path (+40 dB) and a loud path (0 dB). The firmware merges both into one 32-bit float file, so a whisper and a nearby shout are both clean.
+- **44.1, 48 and 96 kHz,** also as 16, 20 or 24 bit.
+- **Proper microphone power:** a 5 V bias supply gives the capsules at least 3.1 V, for full headroom.
+- **Ultrasonic with UltraNox:** a separate MEMS board on its own cable listens for bats from sunset to sunrise. Listening costs only about 0.77 mA; it starts recording when it hears something.
+- **Weeks in the field:** two 18650 cells, about 15-22 mA while recording at 48 kHz (estimate) and about 22 µA in standby.
+- **Works with and without batteries:** on USB or a power bank as well. During recording nothing switches, so nothing clicks.
+- **Plug in and out at any time:** every microphone input has its own protection in hardware.
+- **Bluetooth only for setup,** never during recording. Settings by app or by a text file on the card.
+- **USB-C:** charging, a binaural USB microphone (48/96 kHz, 24 bit), USB drive mode and firmware updates.
+- **Schedules:** dawn chorus, and bat mode automatically from sunset to sunrise based on date and location.
+
+![Inside: board on top of the battery holders](docs/case-open.png)
+
+## Design in short
+- Board 77 × 41 mm, 4 layers with a solid ground plane, audio routed as stripline, filled and capped vias.
+- STM32U575 processor, AKM AK5704 four-channel ADC, 8 MB PSRAM as a buffer, microSD with its own LDO.
+- Separate low-noise supplies for analog, digital, the card and the preamp, each switched off when not needed.
+- BQ25302 charger with a seamless power path (LM66200), battery protection and reverse polarity protection per cell.
+- CH592F Bluetooth chip with its own power switch.
+- All parts on one side, assembled by JLCPCB. 3D-printed MJF case: flat without cells, or with room for two 18650s.
+- Every chip checked against its datasheet in several independent reviews; circuits simulated, design rule checks clean.
+
+![Board top](docs/board-top.png)
+
+![Board bottom](docs/board-bottom.png)
+
+## UltraNox — Explore the Unheard
+A 19 × 29 mm board with an Infineon MEMS microphone and an instrumentation amplifier, connected with a standard 4-pole jack cable. It amplifies at the source, so the cable length does not matter for the signal.
+
+| | |
+|---|---|
+| ![UltraNox board](docs/ultranox-board.png) | ![UltraNox case](docs/ultranox-case.png) |
+
+## Status (December 2026)
+Design finished and reviewed, ready to order. Nothing built yet. The first version is [Whisper v1](https://github.com/PD4CW/pd4cw-whisper-v1).
+
+---
+*Private project by PD4CW.*
