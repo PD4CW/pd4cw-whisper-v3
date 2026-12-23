@@ -51,4 +51,4 @@ A 19 × 29 mm board with an Infineon MEMS microphone and an instrumentation ampl
 Design finished and reviewed, ready to order. Nothing built yet. The first version is [Whisper v1](https://github.com/PD4CW/pd4cw-whisper-v1).
 
 ---
-*Private project by PD4CW.*
+*Project by PD4CW.*
