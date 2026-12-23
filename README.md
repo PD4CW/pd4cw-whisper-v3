@@ -1,8 +1,8 @@
-# Whisper rev3 — ultra-quiet binaural field recorder
+# Whisper v3 — ultra-quiet binaural field recorder
 
 The final version of **PD4CW**'s Whisper: a pocket-sized stereo recorder for nature sound, built for audiophile quality and weeks in the field. With the UltraNox add-on it also listens for bats in the ultrasonic range.
 
-![Whisper rev3 with two 18650 cells](docs/case-battery.png)
+![Whisper v3 with two 18650 cells](docs/case-battery.png)
 
 ## What it does
 - **Binaural stereo:** two electret capsules, one per ear, on a single 3.5 mm stereo jack. Made for the PUI AOM-5024 and Primo EM272.
