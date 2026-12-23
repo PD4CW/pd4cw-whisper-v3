@@ -1,4 +1,4 @@
-# Whisper v3 — ultra-quiet binaural field recorder
+# Whisper v3 — ultra-quiet field recorder
 
 The final version of **PD4CW**'s Whisper: a pocket-sized stereo recorder for nature sound, built for audiophile quality and weeks in the field. With the UltraNox add-on it also listens for bats in the ultrasonic range.
 
