@@ -14,7 +14,7 @@ The final version of **PD4CW**'s Whisper: a pocket-sized stereo recorder for nat
 - **Weeks in the field:** two 18650 cells, about 15-22 mA while recording at 48 kHz (estimate) and about 22 µA in standby.
 - **Works with and without batteries:** on USB or a power bank as well. During recording nothing switches, so nothing clicks.
 - **Plug in and out at any time:** every microphone input has its own protection in hardware.
-- **Bluetooth only for setup,** never during recording. The app sets the mode, the schedule and the clock (time taken from the phone); a text file on the card works too.
+- **Bluetooth only when you need it:** always off during recording, unless you press the button. The app sets the mode, the schedule and the clock (time taken from the phone); a text file on the card works too.
 - **USB-C:** charging, a binaural USB microphone (48/96 kHz, 24 bit), USB drive mode and firmware updates.
 - **Schedules:** dawn chorus, and bat mode automatically from sunset to sunrise based on date and location.
 - **Looks after itself:** a self-test of noise floor and capsule voltage at switch-on, the remaining recording time as a LED blink code, a daily log of temperature, battery and card, and it carries on recording after a reset.
